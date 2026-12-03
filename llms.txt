@@ -142,3 +142,4 @@
 - [Buyer resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/buyer/)
 - [Store Associate resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/store-associate/)
 - [Cashier resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/cashier/)
+- [Delivery Driver resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/delivery-driver/)
