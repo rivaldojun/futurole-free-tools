@@ -145,3 +145,4 @@
 - [Delivery Driver resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/delivery-driver/)
 - [Customer Experience Manager resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/customer-experience-manager/)
 - [Implementation Specialist resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/implementation-specialist/)
+- [Technical Support Engineer resume keywords](https://rivaldojun.github.io/futurole-free-tools/resume-keywords/technical-support-engineer/)
